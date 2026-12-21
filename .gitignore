@@ -1,0 +1,13 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Dependencies & build outputs
+node_modules/
+dist/
+server/dist/
+client/dist/
+server/.daily-automation-state.json
+*.log
